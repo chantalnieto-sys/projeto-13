@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apresentação do Projeto</title>
+  <style>
+    :root { --azul:#173b73; --azul2:#2563eb; --claro:#eef4ff; --texto:#243047; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font-family:Arial, Helvetica, sans-serif; color:var(--texto); background:#f5f7fb; line-height:1.6; }
+    header { min-height:310px; padding:70px 20px; display:grid; place-items:center; text-align:center; color:white;
+      background:linear-gradient(135deg, rgba(13,35,75,.96), rgba(37,99,235,.82)), radial-gradient(circle at top right,#75b8ff,#173b73); }
+    header h1 { margin:0 0 12px; font-size:clamp(2.2rem,6vw,4rem); }
+    header p { margin:0; font-size:1.1rem; opacity:.95; }
+    nav { position:sticky; top:0; z-index:5; display:flex; justify-content:center; flex-wrap:wrap; gap:8px; padding:12px; background:#fff; box-shadow:0 3px 14px #14284b16; }
+    nav a { color:var(--azul); text-decoration:none; font-weight:700; padding:8px 13px; border-radius:20px; }
+    nav a:hover { background:var(--claro); }
+    main { width:min(950px,92%); margin:35px auto 60px; }
+    section { background:#fff; margin:22px 0; padding:clamp(22px,4vw,38px); border-radius:18px; box-shadow:0 8px 28px #172b4d0d; }
+    h2 { color:var(--azul); margin-top:0; font-size:1.7rem; }
+    .autores { color:#64748b; font-weight:600; }
+    ul, ol { padding-left:24px; }
+    li { margin:8px 0; }
+    .prints { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; margin-top:18px; }
+    .print { min-height:155px; border:2px dashed #9bb5df; border-radius:12px; background:var(--claro); display:grid; place-items:center; text-align:center; padding:18px; color:#41618f; }
+    .print img { width:100%; height:100%; max-height:240px; object-fit:contain; border-radius:8px; }
+    pre { overflow-x:auto; background:#101b2e; color:#e5efff; padding:18px; border-radius:12px; font-size:.9rem; }
+    .pergunta { padding:20px; border-left:5px solid var(--azul2); background:var(--claro); border-radius:8px; font-size:1.15rem; font-weight:700; }
+    form { display:grid; gap:12px; margin-top:20px; }
+    input, textarea { width:100%; padding:12px 14px; border:1px solid #cbd5e1; border-radius:9px; font:inherit; }
+    textarea { min-height:100px; resize:vertical; }
+    button { border:0; border-radius:9px; background:var(--azul2); color:#fff; padding:12px 20px; font-weight:700; cursor:pointer; }
+    button:hover { background:var(--azul); }
+    #retorno { color:#17623a; font-weight:700; }
+    footer { text-align:center; padding:25px; color:#64748b; }
+  </style>
+</head>
+<body>
+  <header id="inicio">
+    <div>
+      <h1>Você decide o futuro da IA</h1>
+      <p>Apresentação do projeto</p>
+    </div>
+  </header>
+  <nav aria-label="Navegação principal">
+    <a href="#projeto">Projeto</a><a href="#objetivos">Objetivos</a><a href="#etapas">Como foi feito?</a><a href="#duvidas">Dúvidas</a>
+  </nav>
+  <main>
+    <section id="projeto">
+      <h2>Sobre o projeto</h2>
+      <p>Este espaço apresenta a ideia do projeto, seu propósito e o que foi desenvolvido.</p>
+      <p class="autores">Autores: escreva aqui o nome dos integrantes.</p>
+    </section>
+    <section id="objetivos">
+      <h2>Objetivos</h2>
+      <ul>
+        <li>Apresentar o tema e explicar sua importância.</li>
+        <li>Informar e envolver o público por meio de uma experiência interativa.</li>
+        <li>Estimular a reflexão e a participação dos visitantes.</li>
+      </ul>
+    </section>
+    <section id="etapas">
+      <h2>Como foi feito?</h2>
+      <ol>
+        <li>Planejamos a ideia e definimos o objetivo do projeto.</li>
+        <li>Organizamos o conteúdo e as etapas da experiência.</li>
+        <li>Criamos a estrutura da página com HTML.</li>
+        <li>Usamos CSS para definir cores, fontes e organização visual.</li>
+        <li>Adicionamos JavaScript para incluir interatividade, quando necessário.</li>
+        <li>Testamos a página e fizemos ajustes.</li>
+      </ol>
+      <h3>Capturas de tela do site</h3>
+      <p>Substitua os espaços abaixo pelos prints do seu projeto.</p>
+      <div class="prints">
+        <div class="print">Print 1<br>Adicione aqui uma captura da tela inicial</div>
+        <div class="print">Print 2<br>Adicione aqui uma captura de uma etapa do projeto</div>
+        <div class="print">Print 3<br>Adicione aqui uma captura do resultado</div>
+      </div>
+      <h3>Trecho do código</h3>
+      <pre><code>&lt;h1&gt;Você decide o futuro da IA&lt;/h1&gt;
+&lt;p&gt;Conheça o projeto e participe!&lt;/p&gt;</code></pre>
+      <p>Você pode trocar esse exemplo por partes do código HTML, CSS ou JavaScript que utilizou.</p>
+    </section>
+    <section id="duvidas">
+      <h2>Dúvidas e comentários</h2>
+      <p class="pergunta">A inteligência artificial deve tomar decisões importantes no nosso lugar ou essa responsabilidade deve continuar com as pessoas?</p>
+      <p>Agora é o momento de fazer perguntas, compartilhar opiniões e conversar sobre o projeto.</p>
+      <form id="formPergunta">
+        <label for="nome">Seu nome (opcional)</label>
+        <input id="nome" type="text" placeholder="Digite seu nome">
+        <label for="comentario">Sua pergunta ou comentário</label>
+        <textarea id="comentario" required placeholder="Escreva aqui..."></textarea>
+        <button type="submit">Enviar comentário</button>
+        <p id="retorno" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <footer>Projeto escolar • Apresentação</footer>
+  <script>
+    document.getElementById('formPergunta').addEventListener('submit', function(event) {
+      event.preventDefault();
+      const comentario = document.getElementById('comentario').value.trim();
+      if (!comentario) return;
+      document.getElementById('retorno').textContent = 'Obrigado pela participação! Seu comentário foi registrado nesta página.';
+      this.reset();
+    });
+  </script>
+</body>
+</html>
